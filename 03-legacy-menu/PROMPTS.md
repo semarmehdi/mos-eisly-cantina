@@ -32,3 +32,5 @@ Copy (exact):
 **What I corrected after generation:**
 
 - The agent added `cdn.tailwindcss.com` to the head: rejected that line.
+
+Add a darker purple to the background !
